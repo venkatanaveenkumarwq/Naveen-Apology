@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sorry Bangaram 🥺❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:Poppins,sans-serif;background:linear-gradient(180deg,#0f0f0f,#1a1a1a 30%,#ff1744);min-height:100vh;overflow-x:hidden;color:#fff}
+.ball{position:fixed;inset:0;pointer-events:none;z-index:0}.ball span{position:absolute;animation:float 7s linear infinite;font-size:26px}
+@keyframes float{0%{transform:translateY(110vh)}100%{transform:translateY(-20vh) rotate(20deg)}}
+@keyframes pop{from{transform:scale(.9) translateY(10px);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes shake{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+@keyframes glow{0%,100%{box-shadow:0 0 20px #ff1744}50%{box-shadow:0 0 40px #ffca28}}
+header{position:fixed;top:0;left:0;right:0;text-align:center;z-index:5;padding:12px 0 0}header h1{font-size:11px;letter-spacing:3px;color:#ffca28;font-weight:900}header h2{font-family:'Great Vibes';font-size:42px;color:#fff;text-shadow:0 4px 20px rgba(0,0,0,.5)}
+.music{position:fixed;top:86px;right:14px;z-index:20;background:#fff;border:0;padding:8px 14px;border-radius:20px;font-weight:700;cursor:pointer;box-shadow:0 10px 20px rgba(0,0,0,.3);color:#000}
+.wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:108px 14px 40px;position:relative;z-index:2}
+.card{width:100%;max-width:420px;background:rgba(255,255,255,.97);border-radius:28px;padding:26px 20px;text-align:center;box-shadow:0 25px 60px rgba(0,0,0,.4);animation:pop .5s;color:#333}
+h3{font-family:'Great Vibes';font-size:36px;color:#d50000;line-height:1.05} p{font-size:13.5px;color:#475569;line-height:1.6;margin:8px 0 14px}
+.btn{width:100%;background:linear-gradient(135deg,#ff1744,#d50000);color:#fff;border:0;padding:14px;border-radius:30px;font-weight:800;cursor:pointer;font-size:14px;box-shadow:0 10px 20px rgba(255,23,68,.3)}
+.btn.gold{background:linear-gradient(135deg,#ffca28,#ff9800);color:#000;animation:glow 1.5s infinite}
+.btn.small{width:auto;padding:10px 20px}
+.inputs{display:flex;gap:10px;justify-content:center;margin:16px 0}.inputs input{width:54px;height:54px;border-radius:16px;border:2px solid #ffcdd2;text-align:center;font-size:22px;font-weight:800;color:#d50000;outline:none;background:#fff5f5}
+.progress{height:12px;background:#ffebee;border-radius:20px;overflow:hidden}.bar{height:100%;width:0%;background:linear-gradient(90deg,#ff1744,#ffca28)}
+.ram-box{background:#000;color:#fff;border-radius:20px;padding:16px;margin:12px 0;border:2px solid #ffca28}
+.ram-box b{color:#ffca28}
+.hug{font-size:80px;animation:bounce 1s infinite;cursor:pointer}
+.env{width:280px;height:180px;margin:16px auto;position:relative;cursor:pointer}.env-front{width:100%;height:100%;background:#d50000;border-radius:0 0 16px 16px;position:relative;z-index:2;display:flex;align-items:center;justify-content:center;font-size:40px}.env-flap{position:absolute;top:0;left:0;width:100%;height:90px;background:#ff1744;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:.8s;z-index:3}.env.open .env-flap{transform:rotateX(180deg)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:50;display:none;align-items:center;justify-content:center;padding:20px}.modal.show{display:flex}.paper{background:#fff;border-radius:20px;max-width:420px;padding:26px;animation:pop .4s;max-height:85vh;overflow:auto;color:#333}
+.quiz-opt{width:100%;padding:12px;border:2px solid #ffebee;border-radius:16px;margin:8px 0;cursor:pointer;background:#fff5f5;font-weight:600;font-size:13px;text-align:left}
+.quiz-opt:hover{border-color:#ff1744;background:#ffebee}
+.secret{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.sc{padding:20px 10px;border-radius:16px;color:#fff;font-weight:700;cursor:pointer;min-height:80px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#ff1744,#d50000)}.sc.open{background:#fff;color:#d50000;border:2px dashed #ff8a80}
+.yn{display:flex;gap:12px;height:90px;position:relative;margin-top:14px}.yn button{border:0;border-radius:18px;font-weight:800;height:60px;font-size:18px;cursor:pointer;padding:0 28px}#yes{background:#22c55e;color:#fff;flex:1}#no{background:#333;color:#fff;position:absolute;right:0;top:0}
+.wheel{width:190px;height:190px;border-radius:50%;margin:16px auto;border:8px solid #fff;background:conic-gradient(#ff1744 0 25%,#ffca28 25% 50%,#d50000 50% 75%,#ff9800 75% 100%);box-shadow:0 15px 30px rgba(0,0,0,.2);transition:transform 3s cubic-bezier(.17,.67,.2,1);cursor:pointer;position:relative}.wheel span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:60px;height:60px;background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px}
+.cert{background:#fff;border:5px double #d50000;padding:20px;border-radius:14px;font-family:'Great Vibes';font-size:24px;color:#d50000}
+.hide{display:none!important}.confetti{position:fixed;inset:0;pointer-events:none;z-index:100}
+.badge{display:inline-block;background:#fff3e0;color:#e65100;padding:6px 14px;border-radius:20px;font-size:11px;font-weight:800;margin:6px 0}
+.pamper-bar{display:flex;justify-content:space-between;background:#ffebee;padding:10px 12px;border-radius:14px;margin:8px 0;font-size:12px;font-weight:700}
+</style></head>
+<body>
+<div class="ball" id="ball"></div>
+<header><h1>🔥 ENERGETIC STAR SPECIAL 🔥</h1><h2>Sorry Bangaram</h2></header>
+<button class="music" id="musicBtn">🎵 Play Song</button>
+<audio id="bgMusic" loop src="./Nuvvunte Chale Song.mp3"></audio>
+
+<div class="wrap">
+<!--1 PASS-->
+<div class="card" id="s1"><div style="font-size:42px">🥺❤️</div><span class="badge">ONLY FOR MY GF • TOP SECRET</span><h3>Bangaram, Kopam Poyinda?</h3><p>Nuvvu kopam ga unnav ani telisi - Ram Pothineni style lo oka mass pampering website chesa. Code enter chey!</p><div class="inputs"><input maxlength="1" type="tel" class="p"><input maxlength="1" type="tel" class="p"><input maxlength="1" type="tel" class="p"><input maxlength="1" type="tel" class="p"></div><p id="err" style="color:#dc2626;min-height:16px;font-size:12px"></p><button class="btn" id="unlock">Unlock Pampering ❤️</button><p style="font-size:11px;color:#94a3b8;margin-top:10px">Hint: 0506 💌</p></div>
+
+<!--2 LOADING-->
+<div class="card hide" id="s2"><div style="font-size:36px">🥺</div><h3>Sorry Loading...</h3><p>Kopam thaggisthunnam... Pampering ready chesthunnam...</p><div class="progress"><div class="bar" id="bar"></div></div><p id="pct" style="font-family:'Great Vibes';font-size:24px;color:#d50000">0%</p></div>
+
+<!--3 RAM DIALOGUE-->
+<div class="card hide" id="sRam"><span class="badge">🔥 RAM POTHINENI STYLE 🔥</span><h3>Mass Dialogue For You!</h3><div class="ram-box"><p style="color:#fff;font-size:14px;line-height:1.7">"Naa Bangaram kopam ga unte...<br><b>Mass ante nenu kadu ra, nee navve mass!</b><br><br>Nuvvu navvithe - naa world motham blockbuster!"</p><p style="color:#ffca28;font-size:11px;margin-top:8px">- Your Energetic Star ❤️</p></div><p>Ram Pothineni ante neeku ishtam kada, anduke ee style lo!</p><button class="btn gold" id="toHug">Hug Kavala? 🫂</button></div>
+
+<!--4 HUG-->
+<div class="card hide" id="sHug"><h3>Virtual Hug For You!</h3><p>Kopam lo unna naa Bangaram ki - oka pedda hug!</p><div class="hug" id="hug">🫂</div><p id="hugText" style="font-family:'Great Vibes';font-size:22px;color:#d50000;min-height:28px">Hug meeda click chey!</p><div class="pamper-bar"><span>🥺 Kopam Level</span><span id="kopam">100% → 0%</span></div><button class="btn" id="toQuiz">Inka Pamper Cheyala? 😘</button></div>
+
+<!--5 QUIZ-->
+<div class="card hide" id="sQuiz"><h3>Pamper Quiz 😘</h3><p id="qText" style="font-weight:700;color:#d50000;font-size:15px"></p><div id="qOpts"></div><p id="qResult" style="font-family:'Great Vibes';font-size:20px;color:#d50000;min-height:28px"></p><button class="btn hide" id="toGift">Gift Open Chey 🎁</button></div>
+
+<!--6 GIFT-->
+<div class="card hide" id="sGift"><h3>Nee Kosam Gifts!</h3><p>3 surprises - anni nee kopam povalani!</p><div style="font-size:80px;cursor:pointer;animation:shake 1s infinite" id="gift">🎁</div><p id="giftText" style="font-family:'Great Vibes';font-size:22px;color:#d50000;min-height:28px">Tap gift box!</p><button class="btn hide" id="toLetter">Sorry Letter Chadhuvu 💌</button></div>
+
+<!--7 LETTER-->
+<div class="card hide" id="s3"><h3>Sorry Letter For You</h3><p>Envelope meeda click chey Bangaram</p><div class="env" id="env"><div class="env-flap"></div><div style="position:absolute;left:10px;right:10px;top:10px;height:160px;background:#fff;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center"><div style="font-family:'Great Vibes';font-size:22px;color:#d50000">My Dearest Bangaram</div><div>🥺❤️</div></div><div class="env-front">💌</div></div><button class="btn" id="toLove">Continue ✨</button></div>
+
+<!--8 LOVE METER - NO PHOTO SECTION, DIRECT HERE-->
+<div class="card hide" id="s5"><h3>Sorry Meter</h3><p>Naa sorry entha genuine o chudu!</p><div style="font-size:50px">❤️</div><div style="font-size:44px;font-weight:800;color:#d50000"><span id="love">0</span>%</div><p>100% Sorry + 100% Love = Nee Vaade!</p><button class="btn" id="toSec">Continue ❤️</button></div>
+
+<!--9 SECRETS-->
+<div class="card hide" id="s7"><h3>Secret Promises 🎁</h3><p>Only for you Bangaram!</p><div class="secret"><div class="sc" data-m="Inka ninnu eppudu hurt cheyanu. Promise! 🥺">Promise #1 🎁</div><div class="sc" data-m="Nuvvu kopam ga unna, navvuthunna - nuvve naa world ❤️">Promise #2 🎁</div><div class="sc" data-m="Ram Pothineni movie ki manam kalisi veldham! 🔥">Promise #3</div><div class="sc" data-m="Nee kopam poyaka - Ice cream na account! 🍦">Promise #4</div></div><p id="reveal" style="font-family:'Great Vibes';font-size:22px;color:#d50000">Tap a box!</p><button class="btn hide" id="toQ">Final Question ❤️</button></div>
+
+<!--10 QUESTION-->
+<div class="card hide" id="s8"><div style="font-size:30px">🥺❤️</div><h3>Bangaram...</h3><p style="font-weight:700;color:#334155">Kopam Poyinda? Nannu Kshaminchava?</p><div class="yn"><button id="yes">Haa, Poyindi ❤️</button><button id="no">Ledhu 😒</button></div><p style="font-size:11px;color:#94a3b8">No ante kudaradu Bangaram 😜</p></div>
+
+<!--11 WHEEL-->
+<div class="card hide" id="s9"><h3>You Forgave Me! 🎉</h3><div style="font-size:40px">🎉❤️🎉</div><p>Spin chey - nee pampering gift enti o chuddam!</p><div class="wheel" id="wheel"><span>💘</span></div><p id="wheelT" style="font-weight:700;color:#d50000;min-height:24px">Tap to spin!</p><button class="btn" id="toFinal" style="margin-top:12px">Final Surprise 🎀</button></div>
+
+<!--12 FINAL-->
+<div class="card hide" id="s10"><div style="font-size:36px">👑❤️✨</div><h3>Love You Bangaram!</h3><p>Kopam poyindi, navvu vachindi - naa day made!</p><div class="cert"><div style="font-size:12px;font-family:Poppins;letter-spacing:2px;color:#64748b">CERTIFICATE OF FORGIVENESS</div><div style="margin:8px 0">This certifies that</div><div style="font-size:36px">My Bangaram ❤️</div><div style="font-size:14px;font-family:Poppins;margin-top:6px">has forgiven me & is the Cutest GF Ever!<br>Ram Pothineni Fan • My Energetic Star 🌟</div><div style="margin-top:12px;font-size:15px;font-family:Poppins">With all my love,<br><b>Your Boyfriend - Sorry Once Again 🥺</b></div></div><button class="btn gold" id="again" style="margin-top:16px">Hug Again 🫂</button><button class="btn small" style="margin-top:10px;background:#fff;color:#d50000;border:1px solid #ffcdd2" onclick="location.reload()">Replay ↻</button></div>
+</div>
+
+<div class="modal" id="modal"><div class="paper"><div style="font-family:'Great Vibes';font-size:28px;color:#d50000">Sorry Bangaram,</div><p style="text-align:left;color:#334155">Bangaram, nenu emaina thappu chesi unte - nannu kshaminchu. Nuvvu kopam ga unte naaku emi thochatledu. Nee navvu lekunda naa roju complete kadu. Ram Pothineni ante neeku ishtam ani - ee website lo kuda athani style lo cheppa, nuvvu navvali ani. Nuvvu naa life lo chala special. Kopam vadiley, oka chinna navvu navvu - ade naaku pedda gift. Love you always, my Bangaram! Ninnu eppudu hurt cheyanu. Promise! ❤️🥺</p><button class="btn small" id="close">Close 💌</button></div></div>
+<canvas class="confetti" id="cv"></canvas>
+<script>
+const PASS="0506",steps=["s1","s2","sRam","sHug","sQuiz","sGift","s3","s5","s7","s8","s9","s10"];
+function show(id){steps.forEach(s=>document.getElementById(s).classList.add("hide"));document.getElementById(id).classList.remove("hide")}
+let ball=document.getElementById('ball');for(let i=0;i<16;i++){let s=document.createElement('span');s.textContent=['❤️','🥺','🎁','💌','🔥','🌟','🫂'][i%7];s.style.left=Math.random()*95+'vw';s.style.animationDuration=(6+Math.random()*8)+'s';s.style.animationDelay=Math.random()*4+'s';ball.appendChild(s)}
+let ins=document.querySelectorAll('.p');ins.forEach((inp,i)=>{inp.addEventListener('input',()=>{if(inp.value&&i<3)ins[i+1].focus()});inp.addEventListener('keydown',e=>{if(e.key==='Backspace'&&!inp.value&&i>0)ins[i-1].focus()})});
+document.getElementById('unlock').onclick=()=>{let c=[...ins].map(i=>i.value).join('');if(c===PASS){show('s2');let p=0,bar=document.getElementById('bar'),txt=document.getElementById('pct');let it=setInterval(()=>{p+=Math.random()*10+3;if(p>=100){p=100;clearInterval(it);setTimeout(()=>show('sRam'),500)}bar.style.width=p+'%';txt.textContent=Math.floor(p)+'%';},110)}else{document.getElementById('err').textContent='Wrong code Bangaram, try 0506 ❤️';document.getElementById('s1').animate([{transform:'translateX(-6px)'},{transform:'translateX(6px)'},{transform:'translateX(0)'}],{duration:300})}};
+document.getElementById('toHug').onclick=()=>show('sHug');
+let hugCount=0;document.getElementById('hug').onclick=()=>{hugCount++;document.getElementById('hugText').textContent=hugCount>=3?'Hug anipinchinda? Kopam thagginda? 🥺❤️':'Inka oka hug! 🫂';document.getElementById('kopam').textContent=(100-hugCount*30<0?0:100-hugCount*30)+'% kopam left';confetti(40);if(hugCount>=3)document.getElementById('hug').textContent='🫂❤️'};
+document.getElementById('toQuiz').onclick=()=>show('sQuiz');
+let quiz=[
+{q:"1. Nenu evarni ekkuva love chestha?",opts:["Nannu 😍","Nannu matrame ❤️","Nanne Bangaram","Anni correct 😂"],ans:"Anni correct 😂"},
+{q:"2. Nee kopam povalante nenu em cheyali?",opts:["Ice cream konivvali 🍦","1k Times sorry cheppana 🫂","Sorry cheppali 🥺","Anni cheyali ❤️"],ans:"Anni cheyali ❤️"},
+{q:"3. Ram Pothineni lo neeku nachina quality?",opts:["Energy 🔥","Mass 😎","Cutness ❤️","Naa boyfriend lo kuda undi 😜"],ans:"Naa boyfriend lo kuda undi 😜"}
+];
+let qi=0;function renderQ(){let cur=quiz[qi];document.getElementById('qText').textContent=cur.q;let box=document.getElementById('qOpts');box.innerHTML='';cur.opts.forEach(o=>{let b=document.createElement('div');b.className='quiz-opt';b.textContent=o;b.onclick=()=>{document.getElementById('qResult').textContent=o===cur.ans?'Correct! Nuvvu super Bangaram! 🎉':'Haha! Adi kadu, malli try chey 😂';if(qi<quiz.length-1){setTimeout(()=>{qi++;renderQ();document.getElementById('qResult').textContent=''},1000)}else{setTimeout(()=>{document.getElementById('toGift').classList.remove('hide')},800)}};box.appendChild(b)})}renderQ();
+document.getElementById('toGift').onclick=()=>show('sGift');
+let gifts=["🎁 Gift 1: Oka Dress!"," Gift 2: Ice Cream na account!","❤️ Gift 3: Naa full love - lifetime!"];let gi=0;
+document.getElementById('gift').onclick=()=>{if(gi<gifts.length){document.getElementById('giftText').textContent=gifts[gi];confetti(40);gi++;if(gi===gifts.length)document.getElementById('toLetter').classList.remove('hide')}};
+document.getElementById('toLetter').onclick=()=>show('s3');
+document.getElementById('env').onclick=function(){this.classList.add('open');setTimeout(()=>document.getElementById('modal').classList.add('show'),600)};
+document.getElementById('close').onclick=()=>document.getElementById('modal').classList.remove('show');
+document.getElementById('toLove').onclick=()=>{show('s5');let c=0,el=document.getElementById('love');let it=setInterval(()=>{c+=2;el.textContent=c;if(c>=100)clearInterval(it)},18)};
+document.getElementById('toSec').onclick=()=>show('s7');
+let un=0;document.querySelectorAll('.sc').forEach(card=>{card.onclick=()=>{if(!card.classList.contains('open')){card.classList.add('open');card.textContent='Unlocked ❤️';un++;document.getElementById('reveal').textContent=card.dataset.m;confetti(30);if(un===4)document.getElementById('toQ').classList.remove('hide')}}});
+document.getElementById('toQ').onclick=()=>show('s8');
+let no=document.getElementById('no'),idx=0;function moveNo(){let p=document.querySelector('.yn');no.style.left=Math.random()*(p.clientWidth-no.offsetWidth)+'px';no.style.top=Math.random()*50+'px';no.textContent=['Are you sure? 🥺','Just say Yes 😍','No is not option ❤️'][idx%3];idx++}no.addEventListener('mouseenter',moveNo);no.addEventListener('click',moveNo);
+document.getElementById('yes').onclick=()=>{show('s9');bigConfetti()};
+let reasons=["INTHAKU MINCHI NAA VALLA KADU MAA KSHAMINCHU!","NKA ALA BEHAVE CHEYANU!","Nuvvu naa pranam eyy","ippati nunchi nuv cheppinatle vintanu !"];
+document.getElementById('wheel').onclick=function(){this.style.transform=`rotate(${720+Math.random()*1440}deg)`;setTimeout(()=>{document.getElementById('wheelT').textContent='❤️ '+reasons[Math.floor(Math.random()*reasons.length)]+' ❤️'},2800)};
+document.getElementById('toFinal').onclick=()=>{show('s10');bigConfetti();fireworks()};
+document.getElementById('again').onclick=()=>{bigConfetti();fireworks()};
+let music=document.getElementById('bgMusic'),mb=document.getElementById('musicBtn'),playing=false;mb.onclick=async()=>{try{if(!playing){await music.play();mb.textContent='⏸️ Pause';playing=true}else{music.pause();mb.textContent='🎵 Play Song';playing=false}}catch(e){}};
+let cv=document.getElementById('cv'),ctx=cv.getContext('2d');function rs(){cv.width=innerWidth;cv.height=innerHeight}rs();addEventListener('resize',rs);let parts=[];
+function confetti(n=80){for(let i=0;i<n;i++)parts.push({x:Math.random()*cv.width,y:-20,r:6+Math.random()*6,c:`hsl(${Math.random()*40},100%,60%)`,vx:-2+Math.random()*4,vy:2+Math.random()*6,rot:Math.random()*360,vr:-5+Math.random()*10})}
+function bigConfetti(){confetti(180)}(function anim(){ctx.clearRect(0,0,cv.width,cv.height);parts.forEach((p,i)=>{p.x+=p.vx;p.y+=p.vy;p.rot+=p.vr;p.vy+=.05;ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.rot*Math.PI/180);ctx.fillStyle=p.c;ctx.fillRect(-p.r/2,-p.r/2,p.r,p.r);ctx.restore();if(p.y>cv.height)parts.splice(i,1)});requestAnimationFrame(anim)})();
+function fireworks(){for(let i=0;i<6;i++)setTimeout(()=>{let d=document.createElement('div');d.textContent='🎆🎇❤️';d.style.cssText=`position:fixed;left:${Math.random()*80+10}vw;top:${Math.random()*40+20}vh;font-size:30px;z-index:99`;document.body.appendChild(d);setTimeout(()=>d.remove(),1200)},i*250)}
+</script></body></html>
